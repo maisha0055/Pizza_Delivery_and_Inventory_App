@@ -1,0 +1,537 @@
+{
+  "users": [
+    {
+      "name": "Oasis Administrator",
+      "email": "admin@oasis.pizza",
+      "password": "$2b$10$qAfKvWwWT3MT0t.GXSWxJ.l9tfHNxkls4FX9GBiLL4CAGmpwXl..K",
+      "role": "admin",
+      "isVerified": true,
+      "_id": "1fcd1f29-9f01-4d10-a685-3fdb95b4f9fa",
+      "id": "1fcd1f29-9f01-4d10-a685-3fdb95b4f9fa",
+      "createdAt": "2026-11-23T13:05:15.372Z",
+      "updatedAt": "2026-11-23T13:05:15.373Z"
+    },
+    {
+      "name": "Maisha Ahmed (Demo User)",
+      "email": "john@example.com",
+      "password": "$2b$10$qAfKvWwWT3MT0t.GXSWxJ.C1iG1Eiylo5pzesTkVzslseqpxMYOQy",
+      "role": "user",
+      "isVerified": true,
+      "_id": "1d61a8fd-6976-4916-b636-799a10e2416e",
+      "id": "1d61a8fd-6976-4916-b636-799a10e2416e",
+      "createdAt": "2026-11-23T13:05:15.373Z",
+      "updatedAt": "2026-11-23T13:05:15.373Z"
+    }
+  ],
+  "inventory": [
+    {
+      "name": "Thin Crust",
+      "category": "base",
+      "stock": 5,
+      "threshold": 20,
+      "price": 30,
+      "unit": "crusts",
+      "description": "Crispy & light Italian style crust",
+      "_id": "bf61f7ff-bd6c-4290-82fd-381db1765fc1",
+      "id": "bf61f7ff-bd6c-4290-82fd-381db1765fc1",
+      "createdAt": "2026-11-23T13:05:15.374Z",
+      "updatedAt": "2026-11-23T13:05:15.421Z"
+    },
+    {
+      "name": "Hand Tossed",
+      "category": "base",
+      "stock": 50,
+      "threshold": 20,
+      "price": 20,
+      "unit": "crusts",
+      "description": "Classic dough tossed by our pizzaiolo",
+      "_id": "1f526dc2-fa2b-40d9-8691-cc41c16287b3",
+      "id": "1f526dc2-fa2b-40d9-8691-cc41c16287b3",
+      "createdAt": "2026-11-23T13:05:15.374Z",
+      "updatedAt": "2026-11-23T13:05:15.374Z"
+    },
+    {
+      "name": "Cheese Burst",
+      "category": "base",
+      "stock": 35,
+      "threshold": 20,
+      "price": 75,
+      "unit": "crusts",
+      "description": "Crust filled with molten gouda & cheddar",
+      "_id": "1fa3f07a-caf6-47f4-85d3-a84e9455783d",
+      "id": "1fa3f07a-caf6-47f4-85d3-a84e9455783d",
+      "createdAt": "2026-11-23T13:05:15.374Z",
+      "updatedAt": "2026-11-23T13:05:15.374Z"
+    },
+    {
+      "name": "Pan Crust",
+      "category": "base",
+      "stock": 18,
+      "threshold": 20,
+      "price": 40,
+      "unit": "crusts",
+      "description": "Deep dish golden butter-fried crust",
+      "_id": "31a24f78-29f5-4fea-aa98-55b3c37aaa10",
+      "id": "31a24f78-29f5-4fea-aa98-55b3c37aaa10",
+      "createdAt": "2026-11-23T13:05:15.374Z",
+      "updatedAt": "2026-11-23T13:05:15.374Z"
+    },
+    {
+      "name": "Gluten-Free Crust",
+      "category": "base",
+      "stock": 25,
+      "threshold": 15,
+      "price": 60,
+      "unit": "crusts",
+      "description": "Cauliflower & almond flour artisan blend",
+      "_id": "b9bde151-1df1-4e55-a848-f341ac926410",
+      "id": "b9bde151-1df1-4e55-a848-f341ac926410",
+      "createdAt": "2026-11-23T13:05:15.374Z",
+      "updatedAt": "2026-11-23T13:05:15.374Z"
+    },
+    {
+      "name": "Classic Marinara",
+      "category": "sauce",
+      "stock": 58,
+      "threshold": 20,
+      "price": 15,
+      "unit": "portions",
+      "description": "Slow-simmered San Marzano tomatoes with oregano",
+      "_id": "efdabee8-899c-42dd-90c6-fe6641990717",
+      "id": "efdabee8-899c-42dd-90c6-fe6641990717",
+      "createdAt": "2026-11-23T13:05:15.374Z",
+      "updatedAt": "2026-11-23T13:05:15.379Z"
+    },
+    {
+      "name": "Spicy Peri-Peri",
+      "category": "sauce",
+      "stock": 40,
+      "threshold": 20,
+      "price": 25,
+      "unit": "portions",
+      "description": "Fiery bird-eye chili reduction",
+      "_id": "bf67fc86-8b72-4080-bfd3-c61c9d32be22",
+      "id": "bf67fc86-8b72-4080-bfd3-c61c9d32be22",
+      "createdAt": "2026-11-23T13:05:15.374Z",
+      "updatedAt": "2026-11-23T13:05:15.374Z"
+    },
+    {
+      "name": "Creamy Alfredo",
+      "category": "sauce",
+      "stock": 30,
+      "threshold": 20,
+      "price": 30,
+      "unit": "portions",
+      "description": "Rich white garlic butter parmesan cream",
+      "_id": "fc1cbfb0-9fb6-4ac6-89e0-feeda5ba1e90",
+      "id": "fc1cbfb0-9fb6-4ac6-89e0-feeda5ba1e90",
+      "createdAt": "2026-11-23T13:05:15.374Z",
+      "updatedAt": "2026-11-23T13:05:15.374Z"
+    },
+    {
+      "name": "Tangy BBQ",
+      "category": "sauce",
+      "stock": 19,
+      "threshold": 20,
+      "price": 25,
+      "unit": "portions",
+      "description": "Sweet hickory smoke barbecue sauce",
+      "_id": "990a5a9e-e27f-4102-8a61-d372b1c2ac31",
+      "id": "990a5a9e-e27f-4102-8a61-d372b1c2ac31",
+      "createdAt": "2026-11-23T13:05:15.374Z",
+      "updatedAt": "2026-11-23T13:05:15.374Z"
+    },
+    {
+      "name": "Pesto Basilico",
+      "category": "sauce",
+      "stock": 28,
+      "threshold": 20,
+      "price": 35,
+      "unit": "portions",
+      "description": "Fresh pine nuts, Genovese basil & olive oil",
+      "_id": "e9479c3e-3165-4647-b3fc-570216679d80",
+      "id": "e9479c3e-3165-4647-b3fc-570216679d80",
+      "createdAt": "2026-11-23T13:05:15.375Z",
+      "updatedAt": "2026-11-23T13:05:15.375Z"
+    },
+    {
+      "name": "Fresh Mozzarella",
+      "category": "cheese",
+      "stock": 68,
+      "threshold": 20,
+      "price": 45,
+      "unit": "portions",
+      "description": "Creamy Italian whole milk fior di latte",
+      "_id": "8a3c923f-5f03-4537-b9ad-a4df8581a65e",
+      "id": "8a3c923f-5f03-4537-b9ad-a4df8581a65e",
+      "createdAt": "2026-11-23T13:05:15.375Z",
+      "updatedAt": "2026-11-23T13:05:15.379Z"
+    },
+    {
+      "name": "Sharp Cheddar",
+      "category": "cheese",
+      "stock": 42,
+      "threshold": 20,
+      "price": 40,
+      "unit": "portions",
+      "description": "Aged English yellow cheddar",
+      "_id": "4e1da968-c600-42d0-8b5e-c7c893024c49",
+      "id": "4e1da968-c600-42d0-8b5e-c7c893024c49",
+      "createdAt": "2026-11-23T13:05:15.375Z",
+      "updatedAt": "2026-11-23T13:05:15.375Z"
+    },
+    {
+      "name": "Creamy Ricotta",
+      "category": "cheese",
+      "stock": 30,
+      "threshold": 20,
+      "price": 50,
+      "unit": "portions",
+      "description": "Silky whipped artisanal whole milk ricotta",
+      "_id": "beebb830-118b-42f1-9fc5-e8f46e5f6fb0",
+      "id": "beebb830-118b-42f1-9fc5-e8f46e5f6fb0",
+      "createdAt": "2026-11-23T13:05:15.375Z",
+      "updatedAt": "2026-11-23T13:05:15.375Z"
+    },
+    {
+      "name": "Aged Parmesan",
+      "category": "cheese",
+      "stock": 38,
+      "threshold": 20,
+      "price": 55,
+      "unit": "portions",
+      "description": "Parmigiano-Reggiano flakes aged 24 months",
+      "_id": "1ad2cb7d-d6a0-400e-9cbb-9d3439c972b9",
+      "id": "1ad2cb7d-d6a0-400e-9cbb-9d3439c972b9",
+      "createdAt": "2026-11-23T13:05:15.375Z",
+      "updatedAt": "2026-11-23T13:05:15.375Z"
+    },
+    {
+      "name": "Vegan Cashew Cheese",
+      "category": "cheese",
+      "stock": 22,
+      "threshold": 15,
+      "price": 60,
+      "unit": "portions",
+      "description": "Dairy-free organic cultured cashew blend",
+      "_id": "8e9148e3-4632-4994-8a94-c95a3d5f248e",
+      "id": "8e9148e3-4632-4994-8a94-c95a3d5f248e",
+      "createdAt": "2026-11-23T13:05:15.375Z",
+      "updatedAt": "2026-11-23T13:05:15.375Z"
+    },
+    {
+      "name": "Bell Peppers",
+      "category": "veggie",
+      "stock": 63,
+      "threshold": 20,
+      "price": 20,
+      "unit": "portions",
+      "description": "Crunchy trio of green, red & yellow peppers",
+      "_id": "af9ebef5-e6f0-4149-8550-5c01b799ca7d",
+      "id": "af9ebef5-e6f0-4149-8550-5c01b799ca7d",
+      "createdAt": "2026-11-23T13:05:15.375Z",
+      "updatedAt": "2026-11-23T13:05:15.379Z"
+    },
+    {
+      "name": "Red Onions",
+      "category": "veggie",
+      "stock": 53,
+      "threshold": 20,
+      "price": 15,
+      "unit": "portions",
+      "description": "Thinly sliced sweet caramelized red onions",
+      "_id": "fb247e06-00eb-4d72-87f7-51ad336a63c2",
+      "id": "fb247e06-00eb-4d72-87f7-51ad336a63c2",
+      "createdAt": "2026-11-23T13:05:15.376Z",
+      "updatedAt": "2026-11-23T13:05:15.379Z"
+    },
+    {
+      "name": "Black Olives",
+      "category": "veggie",
+      "stock": 48,
+      "threshold": 20,
+      "price": 25,
+      "unit": "portions",
+      "description": "Sliced Spanish pitted black olives",
+      "_id": "e7499358-686e-48e4-a62a-74ba977bc9c8",
+      "id": "e7499358-686e-48e4-a62a-74ba977bc9c8",
+      "createdAt": "2026-11-23T13:05:15.376Z",
+      "updatedAt": "2026-11-23T13:05:15.376Z"
+    },
+    {
+      "name": "Button Mushrooms",
+      "category": "veggie",
+      "stock": 16,
+      "threshold": 20,
+      "price": 25,
+      "unit": "portions",
+      "description": "Fresh earthy brown button mushrooms",
+      "_id": "405e05d7-e7cc-4249-8071-9928e01cdb73",
+      "id": "405e05d7-e7cc-4249-8071-9928e01cdb73",
+      "createdAt": "2026-11-23T13:05:15.376Z",
+      "updatedAt": "2026-11-23T13:05:15.376Z"
+    },
+    {
+      "name": "Pickled Jalapeños",
+      "category": "veggie",
+      "stock": 45,
+      "threshold": 20,
+      "price": 20,
+      "unit": "portions",
+      "description": "Tangy & spicy Mexican pepper coins",
+      "_id": "0fc4666b-7bc3-42a4-a55b-6eff74fc37f7",
+      "id": "0fc4666b-7bc3-42a4-a55b-6eff74fc37f7",
+      "createdAt": "2026-11-23T13:05:15.376Z",
+      "updatedAt": "2026-11-23T13:05:15.376Z"
+    },
+    {
+      "name": "Golden Sweet Corn",
+      "category": "veggie",
+      "stock": 50,
+      "threshold": 20,
+      "price": 15,
+      "unit": "portions",
+      "description": "Sweet steamed American kernel corn",
+      "_id": "9295ba0d-fc55-49be-8e57-55946fa6df9f",
+      "id": "9295ba0d-fc55-49be-8e57-55946fa6df9f",
+      "createdAt": "2026-11-23T13:05:15.376Z",
+      "updatedAt": "2026-11-23T13:05:15.376Z"
+    },
+    {
+      "name": "Sundried Tomatoes",
+      "category": "veggie",
+      "stock": 32,
+      "threshold": 20,
+      "price": 30,
+      "unit": "portions",
+      "description": "Herbed Mediterranean sun-dried tomato strips",
+      "_id": "c0bd3618-1608-488d-bce0-16044163fdfc",
+      "id": "c0bd3618-1608-488d-bce0-16044163fdfc",
+      "createdAt": "2026-11-23T13:05:15.376Z",
+      "updatedAt": "2026-11-23T13:05:15.376Z"
+    },
+    {
+      "name": "Baby Spinach",
+      "category": "veggie",
+      "stock": 35,
+      "threshold": 20,
+      "price": 20,
+      "unit": "portions",
+      "description": "Tender baby farm spinach leaves",
+      "_id": "40b2e496-abf7-45bf-8ae6-604b7add542e",
+      "id": "40b2e496-abf7-45bf-8ae6-604b7add542e",
+      "createdAt": "2026-11-23T13:05:15.377Z",
+      "updatedAt": "2026-11-23T13:05:15.377Z"
+    }
+  ],
+  "pizzas": [
+    {
+      "name": "Margherita Rustica",
+      "description": "The timeless Italian classic with San Marzano marinara, fresh mozzarella slices, extra virgin olive oil, and aromatic basil.",
+      "price": 299,
+      "category": "Veg",
+      "image": "https://images.unsplash.com/photo-1604382355076-af4b0eb60143?auto=format&fit=crop&w=600&q=80",
+      "base": "Hand Tossed",
+      "sauce": "Classic Marinara",
+      "cheese": "Fresh Mozzarella",
+      "vegetables": [
+        "Sundried Tomatoes",
+        "Baby Spinach"
+      ],
+      "isAvailable": true,
+      "_id": "468b55f0-24ea-48d5-86bf-8c47c3020d84",
+      "id": "468b55f0-24ea-48d5-86bf-8c47c3020d84",
+      "createdAt": "2026-11-23T13:05:15.377Z",
+      "updatedAt": "2026-11-23T13:05:15.377Z"
+    },
+    {
+      "name": "Pepperoni Inferno",
+      "description": "Loaded with smoky artisanal pepperoni cuts, melted aged mozzarella, and spicy chili flakes on crispy thin crust.",
+      "price": 449,
+      "category": "Non-Veg",
+      "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80",
+      "base": "Thin Crust",
+      "sauce": "Classic Marinara",
+      "cheese": "Fresh Mozzarella",
+      "vegetables": [
+        "Pickled Jalapeños"
+      ],
+      "isAvailable": true,
+      "_id": "7c630ff7-d172-4bda-854b-aae4a1c020cc",
+      "id": "7c630ff7-d172-4bda-854b-aae4a1c020cc",
+      "createdAt": "2026-11-23T13:05:15.377Z",
+      "updatedAt": "2026-11-23T13:05:15.377Z"
+    },
+    {
+      "name": "Farmhouse Garden Supreme",
+      "description": "Bursting with crunchy bell peppers, tender button mushrooms, sweet golden corn, and red onions with molten cheese burst crust.",
+      "price": 389,
+      "category": "Veg",
+      "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=600&q=80",
+      "base": "Cheese Burst",
+      "sauce": "Classic Marinara",
+      "cheese": "Sharp Cheddar",
+      "vegetables": [
+        "Bell Peppers",
+        "Red Onions",
+        "Button Mushrooms",
+        "Golden Sweet Corn"
+      ],
+      "isAvailable": true,
+      "_id": "0ddacf62-d181-4b76-a6ae-8e62c07ec973",
+      "id": "0ddacf62-d181-4b76-a6ae-8e62c07ec973",
+      "createdAt": "2026-11-23T13:05:15.377Z",
+      "updatedAt": "2026-11-23T13:05:15.377Z"
+    },
+    {
+      "name": "Smoky BBQ Roast",
+      "description": "Tossed in rich sweet hickory BBQ sauce, topped with grilled savory chunks, red onions, and smoked gouda cheese.",
+      "price": 429,
+      "category": "Non-Veg",
+      "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80",
+      "base": "Pan Crust",
+      "sauce": "Tangy BBQ",
+      "cheese": "Sharp Cheddar",
+      "vegetables": [
+        "Red Onions",
+        "Pickled Jalapeños"
+      ],
+      "isAvailable": true,
+      "_id": "d04ccf01-eab9-4452-bdcd-50aa995e11a6",
+      "id": "d04ccf01-eab9-4452-bdcd-50aa995e11a6",
+      "createdAt": "2026-11-23T13:05:15.377Z",
+      "updatedAt": "2026-11-23T13:05:15.377Z"
+    },
+    {
+      "name": "Truffle & Forest Funghi",
+      "description": "Gourmet white pizza with creamy garlic alfredo sauce, sautéed button mushrooms, truffle essence, and aged parmesan flakes.",
+      "price": 499,
+      "category": "Veg",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80",
+      "base": "Thin Crust",
+      "sauce": "Creamy Alfredo",
+      "cheese": "Aged Parmesan",
+      "vegetables": [
+        "Button Mushrooms",
+        "Baby Spinach"
+      ],
+      "isAvailable": true,
+      "_id": "4248693e-a334-4d14-85c2-5acf55f1cf88",
+      "id": "4248693e-a334-4d14-85c2-5acf55f1cf88",
+      "createdAt": "2026-11-23T13:05:15.378Z",
+      "updatedAt": "2026-11-23T13:05:15.378Z"
+    },
+    {
+      "name": "Verde Pesto & Cashew (Vegan)",
+      "description": "A 100% plant-based delight with aromatic Genovese basil pesto, sweet cherry tomatoes, black olives, and cashew cheese.",
+      "price": 419,
+      "category": "Veg",
+      "image": "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=600&q=80",
+      "base": "Gluten-Free Crust",
+      "sauce": "Pesto Basilico",
+      "cheese": "Vegan Cashew Cheese",
+      "vegetables": [
+        "Sundried Tomatoes",
+        "Black Olives",
+        "Baby Spinach"
+      ],
+      "isAvailable": true,
+      "_id": "ec36e751-513e-4f28-ab80-6d678fc3bc34",
+      "id": "ec36e751-513e-4f28-ab80-6d678fc3bc34",
+      "createdAt": "2026-11-23T13:05:15.378Z",
+      "updatedAt": "2026-11-23T13:05:15.378Z"
+    }
+  ],
+  "orders": [
+    {
+      "orderNumber": "OASIS-204918",
+      "userId": "1d61a8fd-6976-4916-b636-799a10e2416e",
+      "customerName": "Maisha Ahmed (Demo User)",
+      "customerEmail": "john@example.com",
+      "customerPhone": "+91 98765 43210",
+      "deliveryAddress": "Flat 402, Sunshine Apartments, Palm Avenue, Tech City",
+      "items": [
+        {
+          "pizzaId": null,
+          "name": "Custom Artisan Pizza",
+          "isCustom": true,
+          "customConfig": {
+            "base": "Cheese Burst",
+            "sauce": "Spicy Peri-Peri",
+            "cheese": "Fresh Mozzarella",
+            "vegetables": [
+              "Bell Peppers",
+              "Button Mushrooms",
+              "Pickled Jalapeños"
+            ]
+          },
+          "quantity": 1,
+          "unitPrice": 310,
+          "totalPrice": 310
+        }
+      ],
+      "subtotal": 310,
+      "tax": 16,
+      "deliveryFee": 40,
+      "totalAmount": 366,
+      "paymentStatus": "paid",
+      "razorpayOrderId": "order_seed_demo_01",
+      "razorpayPaymentId": "pay_demo_success_881",
+      "orderStatus": "In Kitchen",
+      "statusHistory": [
+        {
+          "status": "Order Placed (Awaiting Payment)",
+          "timestamp": "2026-11-23T12:05:15.378Z",
+          "note": "Order initialized"
+        },
+        {
+          "status": "Order Received",
+          "timestamp": "2026-11-23T12:08:35.378Z",
+          "note": "Payment verified via Razorpay"
+        },
+        {
+          "status": "In Kitchen",
+          "timestamp": "2026-11-23T12:35:15.378Z",
+          "note": "Pizzaiolo is baking your artisanal crust"
+        }
+      ],
+      "_id": "455f5fb8-b329-46d5-862b-e377abdc778b",
+      "id": "455f5fb8-b329-46d5-862b-e377abdc778b",
+      "createdAt": "2026-11-23T13:05:15.378Z",
+      "updatedAt": "2026-11-23T13:05:15.378Z"
+    },
+    {
+      "orderNumber": "TEST-ORD-999",
+      "userId": "test_user_id",
+      "customerName": "Test Customer",
+      "customerEmail": "test@example.com",
+      "customerPhone": "9999999999",
+      "deliveryAddress": "123 Baker St",
+      "items": [
+        {
+          "name": "Test Pizza",
+          "quantity": 1,
+          "unitPrice": 200,
+          "totalPrice": 200
+        }
+      ],
+      "subtotal": 200,
+      "tax": 10,
+      "deliveryFee": 40,
+      "totalAmount": 250,
+      "paymentStatus": "paid",
+      "orderStatus": "Delivered",
+      "statusHistory": [
+        {
+          "status": "Order Received",
+          "timestamp": "2026-11-23T13:05:15.431Z"
+        }
+      ],
+      "_id": "19400bb8-f5ca-4ea8-a903-9b4a7d3834fb",
+      "id": "19400bb8-f5ca-4ea8-a903-9b4a7d3834fb",
+      "createdAt": "2026-11-23T13:05:15.431Z",
+      "updatedAt": "2026-11-23T13:05:15.432Z"
+    }
+  ],
+  "notifications": []
+}

@@ -1,0 +1,37 @@
+{
+  "name": "webdev-l3-pizzadeliveryapp",
+  "version": "1.0.0",
+  "description": "Production-grade, full-stack pizza ordering and inventory management platform with real-time tracking and automated stock alerting (OASIS INFOBYTE SIP Level 3 Task 1)",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js",
+    "seed": "node server/scripts/seed.js",
+    "test": "node tests/api.test.js"
+  },
+  "keywords": [
+    "oasis-infobyte",
+    "oibsip",
+    "mern",
+    "full-stack",
+    "react",
+    "nodejs",
+    "socketio",
+    "razorpay",
+    "inventory-management"
+  ],
+  "author": "Maisha Ahmed",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.12.3",
+    "node-cron": "^4.6.0",
+    "nodemailer": "^10.6.1",
+    "razorpay": "^2.9.8",
+    "socket.io": "^4.8.4"
+  }
+}
