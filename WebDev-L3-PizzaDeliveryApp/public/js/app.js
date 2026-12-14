@@ -1676,8 +1676,8 @@ function OasisPizzaApp() {
             </div>
 
             <div className="razorpay-simulation-box">
-              <p style={{ fontSize: '0.85rem', color: '#0369a1', marginBottom: 14 }}>
-                As required in Level 3 Task 1, clicking <strong>"Simulate Payment Success"</strong> verifies the Razorpay signature, decrements ingredient inventory, and confirms the order.
+              <p style={{ fontSize: '0.85rem', color: 'var(--info)', marginBottom: 14 }}>
+                Sandbox Test Mode: Click <strong>"Simulate Success"</strong> to verify the payment signature, decrement ingredient inventory, and confirm your order.
               </p>
 
               <div style={{ display: 'flex', gap: 12 }}>

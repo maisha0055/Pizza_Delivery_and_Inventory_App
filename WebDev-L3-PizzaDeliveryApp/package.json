@@ -1,7 +1,7 @@
 {
   "name": "webdev-l3-pizzadeliveryapp",
   "version": "1.0.0",
-  "description": "Production-grade, full-stack pizza ordering and inventory management platform with real-time tracking and automated stock alerting (OASIS INFOBYTE SIP Level 3 Task 1)",
+  "description": "Full-stack pizza ordering, custom builder, real-time tracking, and inventory management platform",
   "main": "server/server.js",
   "scripts": {
     "start": "node server/server.js",
