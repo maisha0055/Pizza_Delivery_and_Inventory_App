@@ -13,7 +13,7 @@
 ## Quick Start
 
 ```bash
-git clone https://github.com/Incognito180/OIBSIP.git
+git clone https://github.com/maisha0055/OIBSIP.git
 cd OIBSIP/WebDev-L3-PizzaDeliveryApp
 npm install
 npm run seed
