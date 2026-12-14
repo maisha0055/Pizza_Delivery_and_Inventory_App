@@ -20,7 +20,8 @@ exports.getAllPizzas = async (req, res, next) => {
 // @route GET /api/pizzas/builder-options
 exports.getBuilderOptions = async (req, res, next) => {
   try {
-    const items = await Inventory.find({ isAvailable: true });
+    const allItems = await Inventory.find();
+    const items = allItems.filter(i => i.isAvailable !== false);
 
     const bases = items.filter(i => i.category === 'base');
     const sauces = items.filter(i => i.category === 'sauce');

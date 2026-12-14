@@ -75,7 +75,7 @@ async function seedDatabase() {
     { name: 'Baby Spinach', category: 'veggie', stock: 35, threshold: 20, price: 20, unit: 'portions', description: 'Tender baby farm spinach leaves' }
   ];
 
-  await Inventory.insertMany(inventoryItems);
+  await Inventory.insertMany(inventoryItems.map(item => ({ ...item, isAvailable: true })));
   console.log(`📦 Seeded ${inventoryItems.length} Inventory items (Bases, Sauces, Cheeses, Veggies)`);
 
   // 4. Seed Signature Pizzas

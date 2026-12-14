@@ -42,10 +42,10 @@ async function runTests() {
 
   // Test 2: Custom Pizza Builder Options (5 bases, 5 sauces)
   await test('Inventory contains at least 5 bases and 5 sauces as specified in requirements', async () => {
-    const bases = await Inventory.find({ category: 'base' });
-    const sauces = await Inventory.find({ category: 'sauce' });
-    const cheeses = await Inventory.find({ category: 'cheese' });
-    const veggies = await Inventory.find({ category: 'veggie' });
+    const bases = await Inventory.find({ category: 'base', isAvailable: true });
+    const sauces = await Inventory.find({ category: 'sauce', isAvailable: true });
+    const cheeses = await Inventory.find({ category: 'cheese', isAvailable: true });
+    const veggies = await Inventory.find({ category: 'veggie', isAvailable: true });
 
     assert(bases.length >= 5, `Expected >= 5 bases, found ${bases.length}`);
     assert(sauces.length >= 5, `Expected >= 5 sauces, found ${sauces.length}`);
