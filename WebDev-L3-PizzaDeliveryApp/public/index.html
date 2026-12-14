@@ -3,13 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Oasis Pizza — Artisanal Pizza Delivery & Kitchen</title>
-  <meta name="description" content="Order signature pizzas or craft your custom pizza with our interactive pizza builder. Live real-time delivery tracking and seamless checkout.">
+  <title>Oasis Pizza — Wood-Fired Artisanal Kitchen & Delivery</title>
+  <meta name="description" content="Order wood-fired signature pizzas or craft your custom pizza with our interactive atelier builder. Live real-time delivery tracking and seamless checkout.">
   
-  <!-- Google Fonts -->
+  <!-- Prevent theme flash on initial load -->
+  <script>
+    (function() {
+      try {
+        var savedTheme = localStorage.getItem('oasis_theme');
+        if (savedTheme === 'dark' || (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Google Fonts: Fraunces (Display Serif), DM Sans (UI), JetBrains Mono (Data/IDs) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..700&family=Fraunces:ital,opsz,wght@0,9..144,600..800;1,9..144,600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
   
   <!-- Font Awesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -32,11 +46,11 @@
 </head>
 <body>
   <div id="root">
-    <div style="min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: sans-serif; background: #0f172a; color: white;">
-      <div style="text-align: center;">
-        <div style="font-size: 48px; margin-bottom: 12px; animation: bounce 1s infinite;">🍕</div>
-        <h2 style="font-size: 20px; font-weight: 600;">Firing up the Oasis Pizza oven...</h2>
-        <p style="color: #94a3b8; font-size: 14px;">Loading real-time full-stack application</p>
+    <div class="initial-loader">
+      <div class="loader-inner">
+        <div class="loader-icon">🍕</div>
+        <h2>Stoking the Wood-Fired Oven...</h2>
+        <p>Preparing Oasis Pizza Atelier</p>
       </div>
     </div>
   </div>

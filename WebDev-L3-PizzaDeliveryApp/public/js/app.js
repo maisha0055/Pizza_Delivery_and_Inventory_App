@@ -2,6 +2,22 @@ const { useState, useEffect, useRef, useMemo } = React;
 
 // Main Application Component
 function OasisPizzaApp() {
+  // Theme State (Light / Dark Mode)
+  const [theme, setTheme] = useState(() => {
+    try {
+      const saved = localStorage.getItem('oasis_theme');
+      if (saved === 'dark' || saved === 'light') return saved;
+      return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    } catch (e) { return 'light'; }
+  });
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme);
+    localStorage.setItem('oasis_theme', theme);
+  }, [theme]);
+
+  const toggleTheme = () => setTheme(prev => prev === 'dark' ? 'light' : 'dark');
+
   // Navigation & User State
   const [view, setView] = useState('menu'); // 'menu' | 'builder' | 'tracking' | 'admin'
   const [user, setUser] = useState(() => {
@@ -487,13 +503,20 @@ function OasisPizzaApp() {
         </div>
       )}
 
+      {/* Top Atelier Announcement Ribbon */}
+      <div className="atelier-ribbon">
+        🔥 Wood-Fired Atelier • Free Delivery on Orders Over ₹500 • Live Kitchen Tracking
+      </div>
+
       {/* Top Navigation */}
       <nav className="navbar">
         <div className="nav-container">
           <div className="brand-logo" onClick={() => setView('menu')}>
-            <span className="brand-icon">🍕</span>
-            <span>OASIS PIZZA</span>
-            <span className="brand-tag">SIP L3</span>
+            <div className="brand-emblem">🍕</div>
+            <div className="brand-text-group">
+              <span className="brand-name">Oasis Pizza</span>
+              <span className="brand-sub">Wood-Fired Atelier</span>
+            </div>
           </div>
 
           <div className="nav-links">
@@ -517,6 +540,16 @@ function OasisPizzaApp() {
               <span>Admin Portal</span>
             </button>
 
+            {/* Light / Dark Mode Toggle */}
+            <button
+              className="theme-toggle-btn"
+              onClick={toggleTheme}
+              title={theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
+              aria-label="Toggle color theme"
+            >
+              <i className={theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon'}></i>
+            </button>
+
             {/* Cart Button */}
             <button className="cart-btn" onClick={() => setCartOpen(true)}>
               <i className="fas fa-shopping-bag"></i>
@@ -527,11 +560,11 @@ function OasisPizzaApp() {
             {/* User Profile or Login */}
             {user ? (
               <div className="user-profile-badge">
-                <i className="fas fa-user-circle" style={{ color: 'var(--primary)', fontSize: '1.2rem' }}></i>
+                <i className="fas fa-user-circle" style={{ color: 'var(--primary)', fontSize: '1.15rem' }}></i>
                 <span>{user.name}</span>
-                {user.role === 'admin' && <span style={{ background: '#0f172a', color: 'white', fontSize: '0.65rem', padding: '2px 6px', borderRadius: 4 }}>ADMIN</span>}
+                {user.role === 'admin' && <span style={{ background: 'var(--primary)', color: 'white', fontSize: '0.65rem', padding: '2px 6px', borderRadius: 4 }}>ADMIN</span>}
                 <button
-                  style={{ background: 'none', border: 'none', color: '#94a3b8', cursor: 'pointer', marginLeft: 4 }}
+                  style={{ background: 'none', border: 'none', color: 'var(--text-muted)', cursor: 'pointer', marginLeft: 4 }}
                   title="Logout"
                   onClick={() => {
                     setUser(null);
@@ -543,7 +576,7 @@ function OasisPizzaApp() {
                 </button>
               </div>
             ) : (
-              <button className="nav-btn" style={{ border: '1px solid var(--border)' }} onClick={() => setAuthModal('login')}>
+              <button className="btn-outline" style={{ padding: '7px 14px', borderRadius: 9999 }} onClick={() => setAuthModal('login')}>
                 <i className="fas fa-user"></i>
                 <span>Sign In</span>
               </button>
@@ -559,13 +592,13 @@ function OasisPizzaApp() {
           <div className="hero-container">
             <div>
               <div className="hero-tag">
-                <i className="fas fa-fire"></i> Fresh Italian Dough Handcrafted Daily
+                <i className="fas fa-fire"></i> Stone-Baked Daily • 72h Cold Fermented
               </div>
               <h1 className="hero-title">
-                Artisanal Pizzas, <span>Delivered Hot</span> in Minutes.
+                Wood-Fired Craft, <span>Delivered Hot</span> to Your Table.
               </h1>
               <p className="hero-desc">
-                Crafted with authentic stone-ground flour, slow-fermented dough, and locally-sourced gourmet ingredients. Pick a signature recipe or assemble your dream pizza layer by layer!
+                Hand-stretched Italian dough, San Marzano tomatoes, and fresh artisanal toppings. Order a chef signature or compose your own custom pizza layer by layer.
               </p>
               <div className="hero-actions">
                 <button className="btn-primary" onClick={() => setView('builder')}>
@@ -580,16 +613,31 @@ function OasisPizzaApp() {
                   <span>Explore Signature Menu</span>
                 </button>
               </div>
+              <div className="hero-metrics">
+                <div className="hero-metric-item">
+                  <strong>450°C</strong>
+                  <span>Stone Deck Oven</span>
+                </div>
+                <div className="hero-metric-item">
+                  <strong>5 Bases · 5 Sauces</strong>
+                  <span>Custom Builder</span>
+                </div>
+                <div className="hero-metric-item">
+                  <strong>Real-Time</strong>
+                  <span>Live Order Dispatch</span>
+                </div>
+              </div>
             </div>
 
             <div className="hero-card-preview">
+              <span className="hero-chef-badge">Chef's Pick</span>
               <img
                 src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80"
                 alt="Artisan Pizza"
                 className="hero-pizza-img"
               />
-              <div style={{ fontWeight: 700, fontSize: '1.1rem' }}>Truffle & Forest Funghi</div>
-              <div style={{ color: '#fb923c', fontWeight: 800, marginTop: 4 }}>₹499 • Chef's Choice</div>
+              <div style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '1.25rem' }}>Truffle & Forest Funghi</div>
+              <div style={{ color: '#ff9a76', fontFamily: 'var(--font-mono)', fontWeight: 700, marginTop: 6 }}>₹499 • Wood-Fired</div>
             </div>
           </div>
         </header>
@@ -740,22 +788,22 @@ function OasisPizzaApp() {
                   </div>
                 </div>
 
-                <div style={{ background: '#f8fafc', padding: 16, borderRadius: 12, textAlign: 'left', marginBottom: 16 }}>
-                  <div style={{ fontSize: '0.82rem', fontWeight: 700, color: '#64748b', textTransform: 'uppercase' }}>Selected Recipe:</div>
-                  <div style={{ fontWeight: 700, fontSize: '0.92rem', marginTop: 4 }}>
+                <div className="builder-recipe-card">
+                  <div style={{ fontSize: '0.78rem', fontWeight: 700, color: 'var(--text-muted)', textTransform: 'uppercase' }}>Selected Recipe:</div>
+                  <div style={{ fontWeight: 700, fontSize: '0.94rem', marginTop: 4, color: 'var(--text-main)' }}>
                     {customPizza.base} • {customPizza.sauce}
                   </div>
-                  <div style={{ fontSize: '0.85rem', color: '#475569', marginTop: 2 }}>
+                  <div style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', marginTop: 2 }}>
                     {customPizza.cheese}
                   </div>
-                  <div style={{ fontSize: '0.82rem', color: '#64748b', marginTop: 4 }}>
+                  <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)', marginTop: 4 }}>
                     Toppings ({customPizza.vegetables.length}): {customPizza.vegetables.join(', ') || 'No extra veggies'}
                   </div>
                 </div>
 
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16 }}>
                   <span style={{ fontWeight: 600, color: 'var(--text-muted)' }}>Estimated Price:</span>
-                  <span style={{ fontSize: '1.6rem', fontWeight: 800, color: 'var(--primary)' }}>₹{calculatedCustomPrice}</span>
+                  <span style={{ fontSize: '1.6rem', fontWeight: 800, fontFamily: 'var(--font-mono)', color: 'var(--primary)' }}>₹{calculatedCustomPrice}</span>
                 </div>
 
                 <button className="btn-primary" style={{ width: '100%', justifyContent: 'center' }} onClick={addCustomPizzaToCart}>
@@ -764,7 +812,7 @@ function OasisPizzaApp() {
               </div>
 
               {/* Right Steps & Options Grid */}
-              <div style={{ background: 'white', borderRadius: 'var(--radius-xl)', padding: 28, border: '1px solid var(--border)' }}>
+              <div className="builder-options-panel">
                 {/* 4 Steps Nav */}
                 <div className="builder-step-nav">
                   <button className={`step-tab ${builderStep === 1 ? 'active' : ''}`} onClick={() => setBuilderStep(1)}>
@@ -920,8 +968,7 @@ function OasisPizzaApp() {
                 {/* Navigation Buttons */}
                 <div className="builder-footer-controls">
                   <button
-                    className="btn-secondary"
-                    style={{ color: 'var(--text-main)', borderColor: 'var(--border)' }}
+                    className="btn-outline"
                     disabled={builderStep === 1}
                     onClick={() => setBuilderStep(s => Math.max(1, s - 1))}
                   >
@@ -1007,8 +1054,8 @@ function OasisPizzaApp() {
                 })()}
 
                 {/* Status Message Card */}
-                <div style={{ background: '#f8fafc', padding: 20, borderRadius: 12, marginBottom: 24, border: '1px solid var(--border)' }}>
-                  <div style={{ fontWeight: 800, fontSize: '1.05rem', color: 'var(--secondary)' }}>
+                <div className="tracking-status-banner">
+                  <div style={{ fontWeight: 800, fontSize: '1.05rem', color: 'var(--text-main)' }}>
                     Current Status: <span style={{ color: 'var(--primary)' }}>{activeOrder.orderStatus}</span>
                   </div>
                   <p style={{ color: 'var(--text-muted)', fontSize: '0.88rem', marginTop: 4 }}>
@@ -1020,21 +1067,21 @@ function OasisPizzaApp() {
                 </div>
 
                 {/* Items & Delivery Details */}
-                <div style={{ display: 'grid', gridTemplateColumns: '1.2fr 0.8fr', gap: 24 }}>
+                <div className="tracking-details-grid">
                   <div>
                     <h4 style={{ fontWeight: 700, marginBottom: 12 }}>Items in this Order</h4>
-                    <div style={{ border: '1px solid var(--border)', borderRadius: 8, overflow: 'hidden' }}>
+                    <div className="surface-box">
                       {activeOrder.items && activeOrder.items.map((it, idx) => (
-                        <div key={idx} style={{ padding: '10px 14px', borderBottom: '1px solid #f1f5f9', display: 'flex', justifyContent: 'space-between', fontSize: '0.9rem' }}>
+                        <div key={idx} style={{ padding: '10px 14px', borderBottom: '1px solid var(--border)', display: 'flex', justifyContent: 'space-between', fontSize: '0.9rem' }}>
                           <div>
                             <strong>{it.quantity}x</strong> {it.name}
                             {it.isCustom && it.customConfig && (
-                              <div style={{ fontSize: '0.78rem', color: '#64748b' }}>
+                              <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
                                 {it.customConfig.base} | {it.customConfig.sauce} | {it.customConfig.vegetables?.join(', ')}
                               </div>
                             )}
                           </div>
-                          <span style={{ fontWeight: 700 }}>₹{it.totalPrice}</span>
+                          <span style={{ fontWeight: 700, fontFamily: 'var(--font-mono)' }}>₹{it.totalPrice}</span>
                         </div>
                       ))}
                     </div>
@@ -1042,11 +1089,11 @@ function OasisPizzaApp() {
 
                   <div>
                     <h4 style={{ fontWeight: 700, marginBottom: 12 }}>Delivery Address</h4>
-                    <div style={{ background: '#f8fafc', padding: 14, borderRadius: 8, fontSize: '0.88rem', border: '1px solid var(--border)' }}>
+                    <div className="surface-box" style={{ padding: 14, fontSize: '0.88rem' }}>
                       <div><strong>Recipient:</strong> {activeOrder.customerName}</div>
                       <div><strong>Phone:</strong> {activeOrder.customerPhone}</div>
                       <div style={{ marginTop: 4 }}><strong>Address:</strong> {activeOrder.deliveryAddress}</div>
-                      <div style={{ marginTop: 8, paddingTop: 8, borderTop: '1px solid #e2e8f0', fontWeight: 700, color: 'var(--primary)' }}>
+                      <div style={{ marginTop: 8, paddingTop: 8, borderTop: '1px solid var(--border)', fontWeight: 700, color: 'var(--primary)', fontFamily: 'var(--font-mono)' }}>
                         Total Paid: ₹{activeOrder.totalAmount}
                       </div>
                     </div>
@@ -1061,12 +1108,11 @@ function OasisPizzaApp() {
                       {myOrders.map(ord => (
                         <button
                           key={ord._id || ord.id}
-                          className="btn-secondary"
+                          className="btn-outline"
                           style={{
-                            color: 'var(--text-main)',
                             fontSize: '0.82rem',
                             padding: '6px 12px',
-                            background: (activeOrder._id === ord._id || activeOrder.id === ord.id) ? 'var(--primary-light)' : 'white',
+                            background: (activeOrder._id === ord._id || activeOrder.id === ord.id) ? 'var(--primary-soft)' : 'var(--bg-surface)',
                             borderColor: (activeOrder._id === ord._id || activeOrder.id === ord.id) ? 'var(--primary)' : 'var(--border)'
                           }}
                           onClick={() => {
@@ -1082,8 +1128,8 @@ function OasisPizzaApp() {
                 )}
               </div>
             ) : (
-              <div style={{ textAlign: 'center', padding: '60px 20px', background: 'white', borderRadius: 16, border: '1px solid var(--border)' }}>
-                <i className="fas fa-motorcycle" style={{ fontSize: '3rem', color: '#cbd5e1', marginBottom: 16 }}></i>
+              <div className="empty-state-box">
+                <i className="fas fa-motorcycle" style={{ fontSize: '3rem', color: 'var(--text-muted)', marginBottom: 16 }}></i>
                 <h3>No Active Orders Found</h3>
                 <p style={{ color: 'var(--text-muted)', marginBottom: 20 }}>
                   Craft a custom pizza or pick a signature recipe from our menu to begin live tracking.
@@ -1100,10 +1146,10 @@ function OasisPizzaApp() {
         {view === 'admin' && (
           <section>
             {!adminLoggedIn ? (
-              <div style={{ maxWidth: 460, margin: '40px auto', background: 'white', padding: 32, borderRadius: 16, border: '1px solid var(--border)', boxShadow: 'var(--shadow-md)' }}>
+              <div className="admin-auth-card">
                 <div style={{ textAlign: 'center', marginBottom: 24 }}>
                   <div style={{ fontSize: '2.5rem', marginBottom: 8 }}>🔐</div>
-                  <h2 style={{ fontSize: '1.4rem', fontWeight: 800 }}>Admin Portal Authentication</h2>
+                  <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1.5rem', fontWeight: 700 }}>Admin Portal Authentication</h2>
                   <p style={{ color: 'var(--text-muted)', fontSize: '0.85rem' }}>
                     Separate restricted administrative control panel
                   </p>
@@ -1151,7 +1197,7 @@ function OasisPizzaApp() {
                     />
                   </div>
 
-                  <div style={{ background: '#f8fafc', padding: 12, borderRadius: 8, fontSize: '0.8rem', color: '#64748b', marginBottom: 18 }}>
+                  <div style={{ background: 'var(--bg-surface-alt)', padding: 12, borderRadius: 8, fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: 18, border: '1px solid var(--border)' }}>
                     <strong>Pre-configured Demo Credentials:</strong><br />
                     Email: <code>admin@oasis.pizza</code><br />
                     Password: <code>Admin@12345</code>
@@ -1371,22 +1417,22 @@ function OasisPizzaApp() {
                           {adminInventory.map((item) => {
                             const isLow = item.stock <= item.threshold;
                             return (
-                              <tr key={item._id || item.id} style={{ background: isLow ? '#fff5f5' : 'transparent' }}>
+                              <tr key={item._id || item.id} className={isLow ? 'low-stock-row' : ''}>
                                 <td style={{ fontWeight: 700 }}>
                                   {item.name}
-                                  {isLow && <span style={{ marginLeft: 8, background: '#fee2e2', color: '#dc2626', fontSize: '0.7rem', padding: '2px 6px', borderRadius: 4, fontWeight: 800 }}>LOW STOCK</span>}
+                                  {isLow && <span style={{ marginLeft: 8, background: 'var(--danger-soft)', color: 'var(--danger)', fontSize: '0.7rem', padding: '2px 6px', borderRadius: 4, fontWeight: 800 }}>LOW STOCK</span>}
                                 </td>
                                 <td style={{ textTransform: 'capitalize' }}>{item.category}</td>
-                                <td style={{ fontWeight: 800, color: isLow ? 'var(--danger)' : 'var(--secondary)' }}>
+                                <td style={{ fontWeight: 800, fontFamily: 'var(--font-mono)', color: isLow ? 'var(--danger)' : 'var(--text-main)' }}>
                                   {item.stock} {item.unit || 'units'}
                                 </td>
                                 <td>{item.threshold} units</td>
                                 <td style={{ width: 140 }}>
-                                  <div style={{ background: '#e2e8f0', height: 8, borderRadius: 4, overflow: 'hidden' }}>
+                                  <div style={{ background: 'var(--border)', height: 8, borderRadius: 4, overflow: 'hidden' }}>
                                     <div style={{
                                       width: `${Math.min(100, (item.stock / 50) * 100)}%`,
                                       height: '100%',
-                                      background: isLow ? 'var(--danger)' : 'var(--success)'
+                                      background: isLow ? 'var(--danger)' : 'var(--basil)'
                                     }}></div>
                                   </div>
                                 </td>
@@ -1470,21 +1516,21 @@ function OasisPizzaApp() {
 
                     <div style={{ display: 'grid', gap: 16 }}>
                       {emailLogs.length === 0 ? (
-                        <div style={{ background: 'white', padding: 30, textAlign: 'center', borderRadius: 8, border: '1px solid var(--border)' }}>
+                        <div style={{ background: 'var(--bg-surface)', padding: 30, textAlign: 'center', borderRadius: 12, border: '1px solid var(--border)' }}>
                           No notification emails recorded yet in this session. Trigger one using "Run Stock Cron Audit"!
                         </div>
                       ) : (
                         emailLogs.map((mail) => (
-                          <div key={mail.id} style={{ background: 'white', borderRadius: 12, border: '1px solid var(--border)', padding: 20 }}>
+                          <div key={mail.id} style={{ background: 'var(--bg-surface)', borderRadius: 12, border: '1px solid var(--border)', padding: 20 }}>
                             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
                               <strong style={{ color: 'var(--primary)' }}>{mail.subject}</strong>
-                              <span style={{ fontSize: '0.8rem', color: '#64748b' }}>{new Date(mail.sentAt).toLocaleString()}</span>
+                              <span style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>{new Date(mail.sentAt).toLocaleString()}</span>
                             </div>
-                            <div style={{ fontSize: '0.85rem', color: '#475569', marginBottom: 12 }}>
+                            <div style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', marginBottom: 12 }}>
                               <strong>To:</strong> {mail.to} | <strong>From:</strong> {mail.from}
                             </div>
                             <div
-                              style={{ background: '#f8fafc', padding: 16, borderRadius: 8, fontSize: '0.85rem', border: '1px solid #e2e8f0' }}
+                              style={{ background: '#ffffff', color: '#1c1816', padding: 16, borderRadius: 8, fontSize: '0.85rem', border: '1px solid var(--border)' }}
                               dangerouslySetInnerHTML={{ __html: mail.html }}
                             />
                             {mail.previewUrl && (
@@ -1520,14 +1566,14 @@ function OasisPizzaApp() {
               </div>
             ) : (
               <div>
-                <div style={{ maxHeight: 220, overflowY: 'auto', marginBottom: 16, border: '1px solid #f1f5f9', borderRadius: 8 }}>
+                <div style={{ maxHeight: 220, overflowY: 'auto', marginBottom: 16, border: '1px solid var(--border)', borderRadius: 8 }}>
                   {cart.map((item, idx) => (
-                    <div key={idx} style={{ padding: '10px 12px', borderBottom: '1px solid #f1f5f9', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <div key={idx} style={{ padding: '10px 12px', borderBottom: '1px solid var(--border)', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                       <div style={{ flex: 1 }}>
                         <div style={{ fontWeight: 700, fontSize: '0.92rem' }}>{item.name}</div>
                         <div style={{ fontSize: '0.8rem', color: 'var(--primary)' }}>₹{item.price} each</div>
                         {item.isCustom && item.customConfig && (
-                          <div style={{ fontSize: '0.75rem', color: '#64748b' }}>
+                          <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>
                             {item.customConfig.base} • {item.customConfig.sauce} • {item.customConfig.cheese}
                           </div>
                         )}
@@ -1535,22 +1581,22 @@ function OasisPizzaApp() {
 
                       <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                         <button
-                          style={{ width: 26, height: 26, borderRadius: '50%', border: '1px solid #cbd5e1', background: 'white', cursor: 'pointer' }}
+                          style={{ width: 26, height: 26, borderRadius: '50%', border: '1px solid var(--border-strong)', background: 'var(--bg-surface)', color: 'var(--text-main)', cursor: 'pointer' }}
                           onClick={() => updateCartQuantity(idx, -1)}
                         >-</button>
                         <span style={{ fontWeight: 700, minWidth: 18, textAlign: 'center' }}>{item.quantity}</span>
                         <button
-                          style={{ width: 26, height: 26, borderRadius: '50%', border: '1px solid #cbd5e1', background: 'white', cursor: 'pointer' }}
+                          style={{ width: 26, height: 26, borderRadius: '50%', border: '1px solid var(--border-strong)', background: 'var(--bg-surface)', color: 'var(--text-main)', cursor: 'pointer' }}
                           onClick={() => updateCartQuantity(idx, 1)}
                         >+</button>
-                        <span style={{ fontWeight: 800, minWidth: 60, textAlign: 'right' }}>₹{item.price * item.quantity}</span>
+                        <span style={{ fontWeight: 800, fontFamily: 'var(--font-mono)', minWidth: 60, textAlign: 'right' }}>₹{item.price * item.quantity}</span>
                       </div>
                     </div>
                   ))}
                 </div>
 
                 {/* Delivery Form */}
-                <div style={{ background: '#f8fafc', padding: 14, borderRadius: 8, marginBottom: 16 }}>
+                <div style={{ background: 'var(--bg-surface-alt)', padding: 14, borderRadius: 8, marginBottom: 16, border: '1px solid var(--border)' }}>
                   <div style={{ fontWeight: 700, fontSize: '0.85rem', marginBottom: 8 }}>Delivery Details</div>
                   <div className="form-group" style={{ marginBottom: 10 }}>
                     <label className="form-label" style={{ fontSize: '0.78rem' }}>Delivery Address</label>
@@ -1619,12 +1665,12 @@ function OasisPizzaApp() {
               </div>
             </div>
 
-            <div style={{ background: '#f8fafc', padding: 18, borderRadius: 10, textAlign: 'center', marginBottom: 20 }}>
-              <div style={{ fontSize: '0.85rem', color: '#64748b' }}>Total Payable Amount</div>
-              <div style={{ fontSize: '2.2rem', fontWeight: 800, color: '#0f172a' }}>
+            <div style={{ background: 'var(--bg-surface-alt)', padding: 18, borderRadius: 10, textAlign: 'center', marginBottom: 20, border: '1px solid var(--border)' }}>
+              <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>Total Payable Amount</div>
+              <div style={{ fontSize: '2.2rem', fontWeight: 800, fontFamily: 'var(--font-mono)', color: 'var(--text-main)' }}>
                 ₹{paymentModal.order.totalAmount}
               </div>
-              <div style={{ fontSize: '0.78rem', color: '#0284c7', fontWeight: 700, marginTop: 4 }}>
+              <div style={{ fontSize: '0.78rem', color: 'var(--info)', fontWeight: 700, marginTop: 4 }}>
                 <i className="fas fa-check-shield"></i> Razorpay Test Mode Sandbox Active
               </div>
             </div>
@@ -1882,19 +1928,19 @@ function OasisPizzaApp() {
       )}
 
       {/* Footer */}
-      <footer style={{ background: '#0f172a', color: '#94a3b8', padding: '40px 20px', borderTop: '1px solid #1e293b', marginTop: 60, fontSize: '0.88rem' }}>
+      <footer className="site-footer">
         <div style={{ maxWidth: 1200, margin: '0 auto', display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 20 }}>
           <div>
-            <div style={{ color: 'white', fontWeight: 800, fontSize: '1.2rem', marginBottom: 6 }}>🍕 OASIS PIZZA CO.</div>
-            <p style={{ maxWidth: 400 }}>Full-stack production platform for real-time artisanal pizza ordering, custom builder, and inventory threshold management.</p>
-            <div style={{ marginTop: 8, color: '#f59e0b', fontWeight: 600 }}>OASIS INFOBYTE SIP — Web Development & Design Track (Level 3 Task 1)</div>
+            <div style={{ color: '#faf7f2', fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '1.25rem', marginBottom: 6 }}>🍕 Oasis Pizza — Wood-Fired Atelier</div>
+            <p style={{ maxWidth: 420 }}>Full-stack production platform for real-time artisanal pizza ordering, custom builder, and inventory threshold management.</p>
+            <div style={{ marginTop: 8, color: 'var(--accent-gold)', fontWeight: 600 }}>OASIS INFOBYTE SIP — Web Development &amp; Design Track (Level 3 Task 1)</div>
           </div>
           <div>
-            <div style={{ color: 'white', fontWeight: 700, marginBottom: 8 }}>Quick Portals</div>
+            <div style={{ color: '#faf7f2', fontWeight: 700, marginBottom: 8 }}>Quick Portals</div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-              <a href="#menu" style={{ color: '#94a3b8', textDecoration: 'none' }} onClick={() => setView('menu')}>Signature Menu</a>
-              <a href="#builder" style={{ color: '#94a3b8', textDecoration: 'none' }} onClick={() => setView('builder')}>Custom Pizza Builder</a>
-              <a href="#admin" style={{ color: '#94a3b8', textDecoration: 'none' }} onClick={() => setView('admin')}>Admin Management Portal</a>
+              <a href="#menu" style={{ color: '#a89f96', textDecoration: 'none' }} onClick={() => setView('menu')}>Signature Menu</a>
+              <a href="#builder" style={{ color: '#a89f96', textDecoration: 'none' }} onClick={() => setView('builder')}>Custom Pizza Builder</a>
+              <a href="#admin" style={{ color: '#a89f96', textDecoration: 'none' }} onClick={() => setView('admin')}>Admin Management Portal</a>
             </div>
           </div>
         </div>
