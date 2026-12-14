@@ -3,24 +3,24 @@
     {
       "name": "Oasis Administrator",
       "email": "admin@oasis.pizza",
-      "password": "$2b$10$aau8kfnHpzutVtUEWCLPOuns8uAYaXPpkCH9riMjeqXqt4gXumcHK",
+      "password": "$2b$10$hKemyHZzgSl9O0jBfeKfSerslKP7KuM705iDxLOKdDYTEG9ooundq",
       "role": "admin",
       "isVerified": true,
-      "_id": "6bc63b01-f6bb-4d0a-9fe3-1ab775cc7145",
-      "id": "6bc63b01-f6bb-4d0a-9fe3-1ab775cc7145",
-      "createdAt": "2026-12-14T09:54:21.209Z",
-      "updatedAt": "2026-12-14T09:54:21.210Z"
+      "_id": "effbe541-7705-441b-8337-ca53b5828a9f",
+      "id": "effbe541-7705-441b-8337-ca53b5828a9f",
+      "createdAt": "2026-12-14T10:06:57.010Z",
+      "updatedAt": "2026-12-14T10:06:57.011Z"
     },
     {
-      "name": "Maisha Ahmed (Demo User)",
+      "name": "John Doe",
       "email": "john@example.com",
-      "password": "$2b$10$aau8kfnHpzutVtUEWCLPOuka4u8USJC6sT0NLzUQmLmAw8I4FdIZ6",
+      "password": "$2b$10$hKemyHZzgSl9O0jBfeKfSeLCXSjeK1uhKQPx34hqn3EePTs5EDtPG",
       "role": "user",
       "isVerified": true,
-      "_id": "3c28ade2-552a-4c03-9613-9ed8f62dee1a",
-      "id": "3c28ade2-552a-4c03-9613-9ed8f62dee1a",
-      "createdAt": "2026-12-14T09:54:21.210Z",
-      "updatedAt": "2026-12-14T09:54:21.210Z"
+      "_id": "b689da47-8d6b-44a3-9242-97b21c8f64bb",
+      "id": "b689da47-8d6b-44a3-9242-97b21c8f64bb",
+      "createdAt": "2026-12-14T10:06:57.011Z",
+      "updatedAt": "2026-12-14T10:06:57.011Z"
     }
   ],
   "inventory": [
@@ -33,10 +33,10 @@
       "unit": "crusts",
       "description": "Crispy & light Italian style crust",
       "isAvailable": true,
-      "_id": "054ce8b0-a497-422a-80cd-1262a3276bc2",
-      "id": "054ce8b0-a497-422a-80cd-1262a3276bc2",
-      "createdAt": "2026-12-14T09:54:21.210Z",
-      "updatedAt": "2026-12-14T09:54:21.210Z"
+      "_id": "94f6432f-8676-41a3-a1e9-2c5cc949b68c",
+      "id": "94f6432f-8676-41a3-a1e9-2c5cc949b68c",
+      "createdAt": "2026-12-14T10:06:57.011Z",
+      "updatedAt": "2026-12-14T10:06:57.011Z"
     },
     {
       "name": "Hand Tossed",
@@ -47,10 +47,10 @@
       "unit": "crusts",
       "description": "Classic dough tossed by our pizzaiolo",
       "isAvailable": true,
-      "_id": "0ba4e636-84f0-4719-bffe-d5de67fc9185",
-      "id": "0ba4e636-84f0-4719-bffe-d5de67fc9185",
-      "createdAt": "2026-12-14T09:54:21.210Z",
-      "updatedAt": "2026-12-14T09:54:21.210Z"
+      "_id": "5998143b-183c-49e5-af55-039b45b3b181",
+      "id": "5998143b-183c-49e5-af55-039b45b3b181",
+      "createdAt": "2026-12-14T10:06:57.011Z",
+      "updatedAt": "2026-12-14T10:06:57.011Z"
     },
     {
       "name": "Cheese Burst",
@@ -61,10 +61,10 @@
       "unit": "crusts",
       "description": "Crust filled with molten gouda & cheddar",
       "isAvailable": true,
-      "_id": "bc9b372a-c5d4-479d-afc0-8f61bea90286",
-      "id": "bc9b372a-c5d4-479d-afc0-8f61bea90286",
-      "createdAt": "2026-12-14T09:54:21.210Z",
-      "updatedAt": "2026-12-14T09:54:21.210Z"
+      "_id": "377be23e-7a28-4348-bb91-e8292c0ca46c",
+      "id": "377be23e-7a28-4348-bb91-e8292c0ca46c",
+      "createdAt": "2026-12-14T10:06:57.011Z",
+      "updatedAt": "2026-12-14T10:06:57.011Z"
     },
     {
       "name": "Pan Crust",
@@ -75,10 +75,10 @@
       "unit": "crusts",
       "description": "Deep dish golden butter-fried crust",
       "isAvailable": true,
-      "_id": "3e5f5e18-528b-4bc8-8d4a-d49c33c39497",
-      "id": "3e5f5e18-528b-4bc8-8d4a-d49c33c39497",
-      "createdAt": "2026-12-14T09:54:21.211Z",
-      "updatedAt": "2026-12-14T09:54:21.211Z"
+      "_id": "7ec2705f-5c72-438a-91f2-c8297c9189ce",
+      "id": "7ec2705f-5c72-438a-91f2-c8297c9189ce",
+      "createdAt": "2026-12-14T10:06:57.011Z",
+      "updatedAt": "2026-12-14T10:06:57.011Z"
     },
     {
       "name": "Gluten-Free Crust",
@@ -89,10 +89,10 @@
       "unit": "crusts",
       "description": "Cauliflower & almond flour artisan blend",
       "isAvailable": true,
-      "_id": "8fcc9d5d-b190-4ded-b3f8-e59c1dd8006a",
-      "id": "8fcc9d5d-b190-4ded-b3f8-e59c1dd8006a",
-      "createdAt": "2026-12-14T09:54:21.211Z",
-      "updatedAt": "2026-12-14T09:54:21.211Z"
+      "_id": "7d03a538-5cbf-490a-b54f-01bebcb62ef6",
+      "id": "7d03a538-5cbf-490a-b54f-01bebcb62ef6",
+      "createdAt": "2026-12-14T10:06:57.011Z",
+      "updatedAt": "2026-12-14T10:06:57.011Z"
     },
     {
       "name": "Classic Marinara",
@@ -103,10 +103,10 @@
       "unit": "portions",
       "description": "Slow-simmered San Marzano tomatoes with oregano",
       "isAvailable": true,
-      "_id": "3b5dabc2-44a7-4d32-a15b-f935676fac9d",
-      "id": "3b5dabc2-44a7-4d32-a15b-f935676fac9d",
-      "createdAt": "2026-12-14T09:54:21.211Z",
-      "updatedAt": "2026-12-14T09:54:21.211Z"
+      "_id": "fa82f15a-183b-4080-9b69-af2d790f8ac2",
+      "id": "fa82f15a-183b-4080-9b69-af2d790f8ac2",
+      "createdAt": "2026-12-14T10:06:57.011Z",
+      "updatedAt": "2026-12-14T10:06:57.011Z"
     },
     {
       "name": "Spicy Peri-Peri",
@@ -117,10 +117,10 @@
       "unit": "portions",
       "description": "Fiery bird-eye chili reduction",
       "isAvailable": true,
-      "_id": "8453640d-7875-4ee8-a6b0-d83abf4b2ca9",
-      "id": "8453640d-7875-4ee8-a6b0-d83abf4b2ca9",
-      "createdAt": "2026-12-14T09:54:21.211Z",
-      "updatedAt": "2026-12-14T09:54:21.211Z"
+      "_id": "ba8382fc-f00c-457a-87e0-cf8c50fa9c94",
+      "id": "ba8382fc-f00c-457a-87e0-cf8c50fa9c94",
+      "createdAt": "2026-12-14T10:06:57.011Z",
+      "updatedAt": "2026-12-14T10:06:57.011Z"
     },
     {
       "name": "Creamy Alfredo",
@@ -131,10 +131,10 @@
       "unit": "portions",
       "description": "Rich white garlic butter parmesan cream",
       "isAvailable": true,
-      "_id": "e26a5bb8-3c86-476f-bc98-5073924dac34",
-      "id": "e26a5bb8-3c86-476f-bc98-5073924dac34",
-      "createdAt": "2026-12-14T09:54:21.211Z",
-      "updatedAt": "2026-12-14T09:54:21.211Z"
+      "_id": "fb85d388-f0e4-42c2-bfff-7e25d3d35d83",
+      "id": "fb85d388-f0e4-42c2-bfff-7e25d3d35d83",
+      "createdAt": "2026-12-14T10:06:57.012Z",
+      "updatedAt": "2026-12-14T10:06:57.012Z"
     },
     {
       "name": "Tangy BBQ",
@@ -145,10 +145,10 @@
       "unit": "portions",
       "description": "Sweet hickory smoke barbecue sauce",
       "isAvailable": true,
-      "_id": "e451e40d-b321-4f9e-abd2-51f2657e687b",
-      "id": "e451e40d-b321-4f9e-abd2-51f2657e687b",
-      "createdAt": "2026-12-14T09:54:21.211Z",
-      "updatedAt": "2026-12-14T09:54:21.211Z"
+      "_id": "8b96de2c-c6e8-4c77-bc15-cd04fbeb63ef",
+      "id": "8b96de2c-c6e8-4c77-bc15-cd04fbeb63ef",
+      "createdAt": "2026-12-14T10:06:57.012Z",
+      "updatedAt": "2026-12-14T10:06:57.012Z"
     },
     {
       "name": "Pesto Basilico",
@@ -159,10 +159,10 @@
       "unit": "portions",
       "description": "Fresh pine nuts, Genovese basil & olive oil",
       "isAvailable": true,
-      "_id": "2d5617f2-3ef3-47ea-8db6-9eaf5122d291",
-      "id": "2d5617f2-3ef3-47ea-8db6-9eaf5122d291",
-      "createdAt": "2026-12-14T09:54:21.211Z",
-      "updatedAt": "2026-12-14T09:54:21.211Z"
+      "_id": "acc9973d-0e9d-4791-aacf-f260c109c81f",
+      "id": "acc9973d-0e9d-4791-aacf-f260c109c81f",
+      "createdAt": "2026-12-14T10:06:57.012Z",
+      "updatedAt": "2026-12-14T10:06:57.012Z"
     },
     {
       "name": "Fresh Mozzarella",
@@ -173,10 +173,10 @@
       "unit": "portions",
       "description": "Creamy Italian whole milk fior di latte",
       "isAvailable": true,
-      "_id": "5ba91336-e1e4-40c6-970a-e64432997617",
-      "id": "5ba91336-e1e4-40c6-970a-e64432997617",
-      "createdAt": "2026-12-14T09:54:21.211Z",
-      "updatedAt": "2026-12-14T09:54:21.211Z"
+      "_id": "f3710fbe-70ae-403a-bc36-f4876224a150",
+      "id": "f3710fbe-70ae-403a-bc36-f4876224a150",
+      "createdAt": "2026-12-14T10:06:57.012Z",
+      "updatedAt": "2026-12-14T10:06:57.012Z"
     },
     {
       "name": "Sharp Cheddar",
@@ -187,10 +187,10 @@
       "unit": "portions",
       "description": "Aged English yellow cheddar",
       "isAvailable": true,
-      "_id": "713e48ec-56cc-4f93-b469-ccb769fcb7b0",
-      "id": "713e48ec-56cc-4f93-b469-ccb769fcb7b0",
-      "createdAt": "2026-12-14T09:54:21.211Z",
-      "updatedAt": "2026-12-14T09:54:21.211Z"
+      "_id": "adb377b7-77d7-460a-8250-be3e1590a0ac",
+      "id": "adb377b7-77d7-460a-8250-be3e1590a0ac",
+      "createdAt": "2026-12-14T10:06:57.013Z",
+      "updatedAt": "2026-12-14T10:06:57.013Z"
     },
     {
       "name": "Creamy Ricotta",
@@ -201,10 +201,10 @@
       "unit": "portions",
       "description": "Silky whipped artisanal whole milk ricotta",
       "isAvailable": true,
-      "_id": "0d121324-311e-49d9-9a11-5ffe06adb23a",
-      "id": "0d121324-311e-49d9-9a11-5ffe06adb23a",
-      "createdAt": "2026-12-14T09:54:21.211Z",
-      "updatedAt": "2026-12-14T09:54:21.211Z"
+      "_id": "c3897cde-73e5-4081-8bdc-c739ebb0d654",
+      "id": "c3897cde-73e5-4081-8bdc-c739ebb0d654",
+      "createdAt": "2026-12-14T10:06:57.013Z",
+      "updatedAt": "2026-12-14T10:06:57.013Z"
     },
     {
       "name": "Aged Parmesan",
@@ -215,10 +215,10 @@
       "unit": "portions",
       "description": "Parmigiano-Reggiano flakes aged 24 months",
       "isAvailable": true,
-      "_id": "509da474-00c8-4c14-a4b7-558bc3fc190d",
-      "id": "509da474-00c8-4c14-a4b7-558bc3fc190d",
-      "createdAt": "2026-12-14T09:54:21.212Z",
-      "updatedAt": "2026-12-14T09:54:21.212Z"
+      "_id": "910d0fcc-7588-45f3-822b-26032a3fd890",
+      "id": "910d0fcc-7588-45f3-822b-26032a3fd890",
+      "createdAt": "2026-12-14T10:06:57.013Z",
+      "updatedAt": "2026-12-14T10:06:57.013Z"
     },
     {
       "name": "Vegan Cashew Cheese",
@@ -229,10 +229,10 @@
       "unit": "portions",
       "description": "Dairy-free organic cultured cashew blend",
       "isAvailable": true,
-      "_id": "d57e7d49-19bf-4b74-8ae7-a9b789ce8763",
-      "id": "d57e7d49-19bf-4b74-8ae7-a9b789ce8763",
-      "createdAt": "2026-12-14T09:54:21.212Z",
-      "updatedAt": "2026-12-14T09:54:21.212Z"
+      "_id": "cf0d3cb4-633f-4250-bae7-865cfd92f5b3",
+      "id": "cf0d3cb4-633f-4250-bae7-865cfd92f5b3",
+      "createdAt": "2026-12-14T10:06:57.013Z",
+      "updatedAt": "2026-12-14T10:06:57.013Z"
     },
     {
       "name": "Bell Peppers",
@@ -243,10 +243,10 @@
       "unit": "portions",
       "description": "Crunchy trio of green, red & yellow peppers",
       "isAvailable": true,
-      "_id": "bc23ccf2-6c1b-48bf-88d2-524af658c34c",
-      "id": "bc23ccf2-6c1b-48bf-88d2-524af658c34c",
-      "createdAt": "2026-12-14T09:54:21.212Z",
-      "updatedAt": "2026-12-14T09:54:21.212Z"
+      "_id": "fbeaa1ab-267c-4b14-8fd9-7baf9e7b1c2c",
+      "id": "fbeaa1ab-267c-4b14-8fd9-7baf9e7b1c2c",
+      "createdAt": "2026-12-14T10:06:57.014Z",
+      "updatedAt": "2026-12-14T10:06:57.014Z"
     },
     {
       "name": "Red Onions",
@@ -257,10 +257,10 @@
       "unit": "portions",
       "description": "Thinly sliced sweet caramelized red onions",
       "isAvailable": true,
-      "_id": "2fc336ee-c3ab-44e1-ad9d-270616dcf0bc",
-      "id": "2fc336ee-c3ab-44e1-ad9d-270616dcf0bc",
-      "createdAt": "2026-12-14T09:54:21.212Z",
-      "updatedAt": "2026-12-14T09:54:21.212Z"
+      "_id": "08e0324c-f26f-40b1-9fc2-e5cd2d22b7d1",
+      "id": "08e0324c-f26f-40b1-9fc2-e5cd2d22b7d1",
+      "createdAt": "2026-12-14T10:06:57.014Z",
+      "updatedAt": "2026-12-14T10:06:57.014Z"
     },
     {
       "name": "Black Olives",
@@ -271,10 +271,10 @@
       "unit": "portions",
       "description": "Sliced Spanish pitted black olives",
       "isAvailable": true,
-      "_id": "70a4f9dd-aa9e-493b-ad08-1fb1c0ebfb45",
-      "id": "70a4f9dd-aa9e-493b-ad08-1fb1c0ebfb45",
-      "createdAt": "2026-12-14T09:54:21.212Z",
-      "updatedAt": "2026-12-14T09:54:21.212Z"
+      "_id": "ddf1dad2-efbe-433f-916c-75366486dc11",
+      "id": "ddf1dad2-efbe-433f-916c-75366486dc11",
+      "createdAt": "2026-12-14T10:06:57.014Z",
+      "updatedAt": "2026-12-14T10:06:57.014Z"
     },
     {
       "name": "Button Mushrooms",
@@ -285,10 +285,10 @@
       "unit": "portions",
       "description": "Fresh earthy brown button mushrooms",
       "isAvailable": true,
-      "_id": "fab006ca-457f-42e3-af94-ab97f7df65a8",
-      "id": "fab006ca-457f-42e3-af94-ab97f7df65a8",
-      "createdAt": "2026-12-14T09:54:21.212Z",
-      "updatedAt": "2026-12-14T09:54:21.212Z"
+      "_id": "c9285d6e-4c0f-4fa2-89f7-e8d46163d6b2",
+      "id": "c9285d6e-4c0f-4fa2-89f7-e8d46163d6b2",
+      "createdAt": "2026-12-14T10:06:57.014Z",
+      "updatedAt": "2026-12-14T10:06:57.014Z"
     },
     {
       "name": "Pickled Jalapeños",
@@ -299,10 +299,10 @@
       "unit": "portions",
       "description": "Tangy & spicy Mexican pepper coins",
       "isAvailable": true,
-      "_id": "dc3ad672-7663-460c-ad73-07fefa2cb620",
-      "id": "dc3ad672-7663-460c-ad73-07fefa2cb620",
-      "createdAt": "2026-12-14T09:54:21.212Z",
-      "updatedAt": "2026-12-14T09:54:21.212Z"
+      "_id": "9c90c5cf-0aa4-44dc-93d8-a610cf2088cd",
+      "id": "9c90c5cf-0aa4-44dc-93d8-a610cf2088cd",
+      "createdAt": "2026-12-14T10:06:57.014Z",
+      "updatedAt": "2026-12-14T10:06:57.014Z"
     },
     {
       "name": "Golden Sweet Corn",
@@ -313,10 +313,10 @@
       "unit": "portions",
       "description": "Sweet steamed American kernel corn",
       "isAvailable": true,
-      "_id": "5da9bb12-1407-4451-ae43-105b5b6f6117",
-      "id": "5da9bb12-1407-4451-ae43-105b5b6f6117",
-      "createdAt": "2026-12-14T09:54:21.212Z",
-      "updatedAt": "2026-12-14T09:54:21.212Z"
+      "_id": "51f84d5e-5acc-4852-8752-8b1e94e89de9",
+      "id": "51f84d5e-5acc-4852-8752-8b1e94e89de9",
+      "createdAt": "2026-12-14T10:06:57.014Z",
+      "updatedAt": "2026-12-14T10:06:57.014Z"
     },
     {
       "name": "Sundried Tomatoes",
@@ -327,10 +327,10 @@
       "unit": "portions",
       "description": "Herbed Mediterranean sun-dried tomato strips",
       "isAvailable": true,
-      "_id": "fb20170c-dc8e-4a3d-adfd-58011be2edcd",
-      "id": "fb20170c-dc8e-4a3d-adfd-58011be2edcd",
-      "createdAt": "2026-12-14T09:54:21.212Z",
-      "updatedAt": "2026-12-14T09:54:21.212Z"
+      "_id": "4f42adc8-d8af-4b75-b2c0-40a206ca7f44",
+      "id": "4f42adc8-d8af-4b75-b2c0-40a206ca7f44",
+      "createdAt": "2026-12-14T10:06:57.014Z",
+      "updatedAt": "2026-12-14T10:06:57.014Z"
     },
     {
       "name": "Baby Spinach",
@@ -341,10 +341,10 @@
       "unit": "portions",
       "description": "Tender baby farm spinach leaves",
       "isAvailable": true,
-      "_id": "a6982185-9c49-4b27-aa42-629874de7fc0",
-      "id": "a6982185-9c49-4b27-aa42-629874de7fc0",
-      "createdAt": "2026-12-14T09:54:21.213Z",
-      "updatedAt": "2026-12-14T09:54:21.213Z"
+      "_id": "5dd73143-53bd-4506-873c-3cac48ea5dd3",
+      "id": "5dd73143-53bd-4506-873c-3cac48ea5dd3",
+      "createdAt": "2026-12-14T10:06:57.014Z",
+      "updatedAt": "2026-12-14T10:06:57.014Z"
     }
   ],
   "pizzas": [
@@ -362,10 +362,10 @@
         "Baby Spinach"
       ],
       "isAvailable": true,
-      "_id": "aac1f3c9-6b57-4d67-ba0d-f1fa13dabbb7",
-      "id": "aac1f3c9-6b57-4d67-ba0d-f1fa13dabbb7",
-      "createdAt": "2026-12-14T09:54:21.213Z",
-      "updatedAt": "2026-12-14T09:54:21.213Z"
+      "_id": "2412b58c-b87d-4d4e-aa01-68d43e402df5",
+      "id": "2412b58c-b87d-4d4e-aa01-68d43e402df5",
+      "createdAt": "2026-12-14T10:06:57.015Z",
+      "updatedAt": "2026-12-14T10:06:57.015Z"
     },
     {
       "name": "Pepperoni Inferno",
@@ -380,10 +380,10 @@
         "Pickled Jalapeños"
       ],
       "isAvailable": true,
-      "_id": "46178824-c482-4697-9e24-d759b280ca0b",
-      "id": "46178824-c482-4697-9e24-d759b280ca0b",
-      "createdAt": "2026-12-14T09:54:21.213Z",
-      "updatedAt": "2026-12-14T09:54:21.213Z"
+      "_id": "eeb635cf-6e71-4929-a223-63c06d6d14a5",
+      "id": "eeb635cf-6e71-4929-a223-63c06d6d14a5",
+      "createdAt": "2026-12-14T10:06:57.015Z",
+      "updatedAt": "2026-12-14T10:06:57.015Z"
     },
     {
       "name": "Farmhouse Garden Supreme",
@@ -401,10 +401,10 @@
         "Golden Sweet Corn"
       ],
       "isAvailable": true,
-      "_id": "ce85df69-617b-4130-ac80-b403d92f87a1",
-      "id": "ce85df69-617b-4130-ac80-b403d92f87a1",
-      "createdAt": "2026-12-14T09:54:21.213Z",
-      "updatedAt": "2026-12-14T09:54:21.213Z"
+      "_id": "dbf899c9-9538-447c-aa78-43f6482b7996",
+      "id": "dbf899c9-9538-447c-aa78-43f6482b7996",
+      "createdAt": "2026-12-14T10:06:57.015Z",
+      "updatedAt": "2026-12-14T10:06:57.015Z"
     },
     {
       "name": "Smoky BBQ Roast",
@@ -420,10 +420,10 @@
         "Pickled Jalapeños"
       ],
       "isAvailable": true,
-      "_id": "d8c42c82-06c5-4c68-ab95-17518e370e27",
-      "id": "d8c42c82-06c5-4c68-ab95-17518e370e27",
-      "createdAt": "2026-12-14T09:54:21.213Z",
-      "updatedAt": "2026-12-14T09:54:21.213Z"
+      "_id": "7fdbd410-8696-418f-93b1-00ecdc1b4d4b",
+      "id": "7fdbd410-8696-418f-93b1-00ecdc1b4d4b",
+      "createdAt": "2026-12-14T10:06:57.015Z",
+      "updatedAt": "2026-12-14T10:06:57.015Z"
     },
     {
       "name": "Truffle & Forest Funghi",
@@ -439,10 +439,10 @@
         "Baby Spinach"
       ],
       "isAvailable": true,
-      "_id": "469809cd-2b54-4070-9616-5d7e8367f601",
-      "id": "469809cd-2b54-4070-9616-5d7e8367f601",
-      "createdAt": "2026-12-14T09:54:21.213Z",
-      "updatedAt": "2026-12-14T09:54:21.213Z"
+      "_id": "38d263fe-c425-4eff-9a31-c07cb7e4e154",
+      "id": "38d263fe-c425-4eff-9a31-c07cb7e4e154",
+      "createdAt": "2026-12-14T10:06:57.015Z",
+      "updatedAt": "2026-12-14T10:06:57.015Z"
     },
     {
       "name": "Verde Pesto & Cashew (Vegan)",
@@ -459,17 +459,17 @@
         "Baby Spinach"
       ],
       "isAvailable": true,
-      "_id": "c0970f67-7fd5-4b6a-a11e-143fd778e08c",
-      "id": "c0970f67-7fd5-4b6a-a11e-143fd778e08c",
-      "createdAt": "2026-12-14T09:54:21.213Z",
-      "updatedAt": "2026-12-14T09:54:21.213Z"
+      "_id": "710965e1-0557-44bb-be98-d3e71c6f47f3",
+      "id": "710965e1-0557-44bb-be98-d3e71c6f47f3",
+      "createdAt": "2026-12-14T10:06:57.016Z",
+      "updatedAt": "2026-12-14T10:06:57.016Z"
     }
   ],
   "orders": [
     {
       "orderNumber": "OASIS-204918",
-      "userId": "3c28ade2-552a-4c03-9613-9ed8f62dee1a",
-      "customerName": "Maisha Ahmed (Demo User)",
+      "userId": "b689da47-8d6b-44a3-9242-97b21c8f64bb",
+      "customerName": "John Doe",
       "customerEmail": "john@example.com",
       "customerPhone": "+91 98765 43210",
       "deliveryAddress": "Flat 402, Sunshine Apartments, Palm Avenue, Tech City",
@@ -504,24 +504,24 @@
       "statusHistory": [
         {
           "status": "Order Placed (Awaiting Payment)",
-          "timestamp": "2026-12-14T08:54:21.213Z",
+          "timestamp": "2026-12-14T09:06:57.016Z",
           "note": "Order initialized"
         },
         {
           "status": "Order Received",
-          "timestamp": "2026-12-14T08:57:41.213Z",
+          "timestamp": "2026-12-14T09:10:17.016Z",
           "note": "Payment verified via Razorpay"
         },
         {
           "status": "In Kitchen",
-          "timestamp": "2026-12-14T09:24:21.213Z",
+          "timestamp": "2026-12-14T09:36:57.016Z",
           "note": "Pizzaiolo is baking your artisanal crust"
         }
       ],
-      "_id": "55a363ac-944f-4946-aa25-3eb3d036dba4",
-      "id": "55a363ac-944f-4946-aa25-3eb3d036dba4",
-      "createdAt": "2026-12-14T09:54:21.213Z",
-      "updatedAt": "2026-12-14T09:54:21.213Z"
+      "_id": "3323c8ff-747f-48ee-98cf-4268d3dcf406",
+      "id": "3323c8ff-747f-48ee-98cf-4268d3dcf406",
+      "createdAt": "2026-12-14T10:06:57.016Z",
+      "updatedAt": "2026-12-14T10:06:57.016Z"
     }
   ],
   "notifications": []

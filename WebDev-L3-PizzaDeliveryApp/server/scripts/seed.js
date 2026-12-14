@@ -32,7 +32,7 @@ async function seedDatabase() {
   });
 
   const demoUser = await User.create({
-    name: 'Maisha Ahmed (Demo User)',
+    name: 'John Doe',
     email: 'john@example.com',
     password: userPassword,
     role: 'user',
