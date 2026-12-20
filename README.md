@@ -1,10 +1,10 @@
-# Oasis Pizza — Delivery & Inventory Platform
+# Pizza — Delivery & Inventory Platform
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/Node.js-18+-339933.svg)](https://nodejs.org/)
 [![MongoDB](https://img.shields.io/badge/MongoDB-optional-47A248.svg)](https://www.mongodb.com/)
 
-Oasis Pizza is a full-stack pizza ordering and kitchen-management application. Customers can browse the menu, build custom pizzas, place and track orders, while administrators manage inventory and update order status in real time.
+Pizza is a full-stack pizza ordering and kitchen-management application. Customers can browse the menu, build custom pizzas, place and track orders, while administrators manage inventory and update order status in real time.
 
 ## Features
 
